@@ -1,0 +1,1869 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaushlendra Saxena | Business Analyst & Data-Driven Problem Solver</title>
+  <meta name="description" content="Portfolio of Kaushlendra Saxena — Business Analyst transforming raw business data into actionable insights using Excel, SQL, Power BI, and data visualization." />
+  <meta name="author" content="Kaushlendra Saxena" />
+  <meta name="keywords" content="Business Analyst, Data Analyst, Power BI, SQL, Excel, Tableau, Customer Churn Analysis, Retail Sales Analysis, KPI Tracking, DAX, Python" />
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Kaushlendra Saxena | Business Analyst" />
+  <meta property="og:description" content="Transforming raw business data into actionable insights using Excel, SQL, Power BI, and data visualization to support better business decisions." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="IMAGES/MY PHOTO.png" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Dynamic Cursor Spotlight Follower (CSS + JS) -->
+  <div class="cursor-spotlight" id="cursor-spotlight" aria-hidden="true"></div>
+
+  <!-- Background Decorative Ambient Grid & Ambient Light Orbs -->
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <div class="ambient-glow-secondary" aria-hidden="true"></div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="header-container">
+      <a href="#home" class="brand-logo" aria-label="Kaushlendra Saxena Portfolio Home">
+        <span class="logo-badge">KS</span>
+        <span class="logo-text">Kaushlendra Saxena</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active"><span>Home</span></a></li>
+          <li><a href="#about" class="nav-link"><span>About</span></a></li>
+          <li><a href="#skills" class="nav-link"><span>Skills</span></a></li>
+          <li><a href="#projects" class="nav-link"><span>Projects</span></a></li>
+          <li><a href="#experience" class="nav-link"><span>Experience</span></a></li>
+          <li><a href="#education" class="nav-link"><span>Education</span></a></li>
+          <li><a href="#resume" class="nav-link"><span>Resume</span></a></li>
+        </ul>
+      </nav>
+
+      <!-- CTA Button & Mobile Toggle -->
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-sm header-cta">
+          <span>Let's Connect</span>
+          <svg class="btn-arrow" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
+        </a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#skills" class="mobile-nav-link">Skills & Tools</a></li>
+        <li><a href="#projects" class="mobile-nav-link">Featured Projects</a></li>
+        <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+        <li><a href="#education" class="mobile-nav-link">Education & Certifications</a></li>
+        <li><a href="#resume" class="mobile-nav-link">Resume</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <div class="mobile-nav-footer">
+        <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full">View Resume (PDF)</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    
+    <!-- 1. Hero / Landing Section -->
+    <section id="home" class="section hero-section">
+      <div class="container hero-grid">
+        
+        <!-- Hero Text Content -->
+        <div class="hero-content scroll-reveal">
+          <div class="hero-badge hover-lift">
+            <span class="badge-dot"></span>
+            <span>Business Analyst | Data-Driven Problem Solver</span>
+          </div>
+
+          <h1 class="hero-title">
+            Transforming raw business data into <span class="text-accent glow-text">actionable insights</span>.
+          </h1>
+
+          <p class="hero-description">
+            I transform raw business data into actionable insights using Excel, SQL, Power BI, and data visualization to support better business decisions.
+          </p>
+
+          <!-- Tool Icon Chips Row -->
+          <div class="tools-row" aria-label="Primary Analytical Tools">
+            <span class="tool-label">Core Stack:</span>
+            <div class="tool-chips-group">
+              <span class="tool-chip hover-glow" title="Advanced Excel & Modeling" data-skill="excel">
+                <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="8" y1="13" x2="16" y2="13"></line><line x1="8" y1="17" x2="16" y2="17"></line><line x1="10" y1="9" x2="8" y2="9"></line></svg>
+                <span>Excel</span>
+              </span>
+              <span class="tool-chip hover-glow" title="SQL / MySQL Relational Queries" data-skill="sql">
+                <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+                <span>SQL</span>
+              </span>
+              <span class="tool-chip hover-glow" title="Microsoft Power BI & DAX" data-skill="powerbi">
+                <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="12" width="4" height="8" rx="1"></rect><rect x="10" y="8" width="4" height="12" rx="1"></rect><rect x="17" y="4" width="4" height="16" rx="1"></rect></svg>
+                <span>Power BI</span>
+              </span>
+              <span class="tool-chip hover-glow" title="Tableau Storyboards" data-skill="tableau">
+                <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20M6 6l12 12M6 18L18 6"></path></svg>
+                <span>Tableau</span>
+              </span>
+              <span class="tool-chip hover-glow" title="Python / Pandas" data-skill="python">
+                <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 14.5V14h-2v2.5a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5V11a.5.5 0 0 1 .5-.5H11V8a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v2.5h1.5a.5.5 0 0 1 .5.5v5.5a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5z"></path></svg>
+                <span>Python</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Hero Action Buttons -->
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary hover-glow">
+              <span>View My Projects</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
+            </a>
+            <a href="resume.pdf" download="Kaushlendra_Saxena_Resume.pdf" class="btn btn-outline hover-glow" id="hero-resume-download">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Right Column: Profile Photo Showcase with Surrounding Interactive Skill Orbits -->
+        <div class="hero-media scroll-reveal">
+          <div class="photo-orbital-container" id="photo-orbit-zone">
+            
+            <!-- Floating Skill Badges Orbiting the Picture -->
+            <div class="orbital-badge badge-sql hover-float" title="SQL / MySQL Queries">
+              <div class="orbital-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+              </div>
+              <div class="orbital-info">
+                <span class="orbital-title text-mono">SQL</span>
+                <span class="orbital-sub">MySQL · Joins · CTEs</span>
+              </div>
+            </div>
+
+            <div class="orbital-badge badge-powerbi hover-float" title="Power BI & DAX">
+              <div class="orbital-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="12" width="4" height="8" rx="1"></rect><rect x="10" y="8" width="4" height="12" rx="1"></rect><rect x="17" y="4" width="4" height="16" rx="1"></rect></svg>
+              </div>
+              <div class="orbital-info">
+                <span class="orbital-title text-mono">Power BI</span>
+                <span class="orbital-sub">DAX · Star Schema</span>
+              </div>
+            </div>
+
+            <div class="orbital-badge badge-excel hover-float" title="Advanced Excel Modeling">
+              <div class="orbital-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="8" y1="13" x2="16" y2="13"></line><line x1="8" y1="17" x2="16" y2="17"></line></svg>
+              </div>
+              <div class="orbital-info">
+                <span class="orbital-title text-mono">Excel</span>
+                <span class="orbital-sub">Power Pivot · Modeling</span>
+              </div>
+            </div>
+
+            <div class="orbital-badge badge-tableau hover-float" title="Tableau Storyboards">
+              <div class="orbital-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20M6 6l12 12M6 18L18 6"></path></svg>
+              </div>
+              <div class="orbital-info">
+                <span class="orbital-title text-mono">Tableau</span>
+                <span class="orbital-sub">Storyboards · EDA</span>
+              </div>
+            </div>
+
+            <!-- Profile Photo Frame -->
+            <div class="photo-frame-wrapper">
+              <div class="photo-glow" aria-hidden="true"></div>
+              <div class="photo-ring-pulse" aria-hidden="true"></div>
+              <div class="photo-frame hover-tilt">
+                <img 
+                  src="IMAGES/MY PHOTO.png" 
+                  alt="Kaushlendra Saxena — Business Analyst" 
+                  class="profile-photo"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                />
+                <div class="photo-fallback" style="display: none;">
+                  <span>KS</span>
+                </div>
+              </div>
+              <div class="photo-status-badge hover-lift">
+                <span class="status-indicator"></span>
+                <span>Open to BA / DA Roles</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Signature Hero KPI Tile Strip with Live Animated Counters & Hover Bloom -->
+      <div class="container hero-kpi-container scroll-reveal">
+        <div class="kpi-strip card-interactive" role="region" aria-label="Key Analytics Metrics">
+          
+          <div class="kpi-tile hover-scale" data-target-num="7043">
+            <div class="kpi-number text-mono"><span class="counter-num" data-val="7043">7,043</span></div>
+            <div class="kpi-label">Customer Records Analyzed</div>
+            <div class="kpi-subtext">Telecom Churn & Retention Study</div>
+          </div>
+
+          <div class="kpi-divider" aria-hidden="true"></div>
+
+          <div class="kpi-tile hover-scale highlight-kpi" data-target-num="71.8">
+            <div class="kpi-number text-mono text-gold"><span class="counter-num" data-val="71.8" data-decimal="1">71.8</span>%</div>
+            <div class="kpi-label">High-Risk Churn Persona</div>
+            <div class="kpi-subtext">Early-tenure, M2M, E-check segment</div>
+          </div>
+
+          <div class="kpi-divider" aria-hidden="true"></div>
+
+          <div class="kpi-tile hover-scale" data-target-num="10000">
+            <div class="kpi-number text-mono"><span class="counter-num" data-val="10000">10,000</span></div>
+            <div class="kpi-label">Retail Transactions Modeled</div>
+            <div class="kpi-subtext">Sales & Profitability Study</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        
+        <div class="section-header scroll-reveal">
+          <span class="section-badge hover-lift">01. Background</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">Bridging commercial business understanding with structured analytical execution.</p>
+        </div>
+
+        <div class="about-grid">
+          
+          <!-- Career Narrative Card with Cursor Spotlight -->
+          <div class="about-narrative card card-interactive scroll-reveal">
+            <div class="narrative-header">
+              <span class="card-icon-pill hover-spin">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              </span>
+              <h3 class="card-heading">The Narrative: Business + Analytics</h3>
+            </div>
+            
+            <p class="about-text">
+              I spent <strong>3+ years in client relationship management and business development</strong> — reading accounts, tracking KPIs, and making decisions on incomplete information. I am now formalizing and amplifying that foundation with technical analytics: <strong>SQL, Power BI, Excel modeling, and structured problem solving</strong>.
+            </p>
+            <p class="about-text">
+              In business analysis, technical tools alone are not enough. Understanding customers, commercial sales cycles, operational bottlenecks, and executive stakeholder priorities is what turns descriptive numbers into strategic decisions.
+            </p>
+
+            <div class="about-highlights-list">
+              <div class="highlight-item hover-lift">
+                <div class="highlight-bullet"></div>
+                <div>
+                  <strong>B.Tech, Mechanical Engineering</strong>
+                  <span class="highlight-sub">GLA University — Analytical foundation & problem decomposition</span>
+                </div>
+              </div>
+              <div class="highlight-item hover-lift">
+                <div class="highlight-bullet"></div>
+                <div>
+                  <strong>Bachelor of Education (B.Ed.)</strong>
+                  <span class="highlight-sub">RMPS University — Structured communication & pedagogy</span>
+                </div>
+              </div>
+              <div class="highlight-item hover-lift">
+                <div class="highlight-bullet"></div>
+                <div>
+                  <strong>PG Diploma in Business Analytics (Ongoing)</strong>
+                  <span class="highlight-sub">Career Switch Institute | DCAA — Advanced BI, SQL & EDA</span>
+                </div>
+              </div>
+              <div class="highlight-item hover-lift">
+                <div class="highlight-bullet"></div>
+                <div>
+                  <strong>3+ Years Cross-Functional Experience</strong>
+                  <span class="highlight-sub">Client relationship management, revenue strategy & pipeline operations</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- What I'm Good At Matrix Card -->
+          <div class="about-matrix card card-interactive scroll-reveal">
+            <div class="narrative-header">
+              <span class="card-icon-pill hover-spin">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"></polyline><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+              </span>
+              <h3 class="card-heading">Core Competency Matrix</h3>
+            </div>
+
+            <div class="matrix-table-container">
+              <table class="competency-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Domain Area</th>
+                    <th scope="col">Demonstrated Capabilities</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="matrix-row hover-highlight">
+                    <td class="domain-cell">
+                      <span class="domain-tag hover-lift">Data Analysis</span>
+                    </td>
+                    <td class="skills-cell">Excel (Power Pivot, Lookups, Modeling), SQL queries, Python basics</td>
+                  </tr>
+                  <tr class="matrix-row hover-highlight">
+                    <td class="domain-cell">
+                      <span class="domain-tag hover-lift">Visualization</span>
+                    </td>
+                    <td class="skills-cell">Power BI (DAX, Star Schema, Power Query), Tableau dashboards</td>
+                  </tr>
+                  <tr class="matrix-row hover-highlight">
+                    <td class="domain-cell">
+                      <span class="domain-tag hover-lift">Business Analysis</span>
+                    </td>
+                    <td class="skills-cell">KPI analysis, customer segmentation, trend analysis, root cause discovery</td>
+                  </tr>
+                  <tr class="matrix-row hover-highlight">
+                    <td class="domain-cell">
+                      <span class="domain-tag hover-lift">Database</span>
+                    </td>
+                    <td class="skills-cell">MySQL (aggregation, joins, filtering, CTEs, schema mapping)</td>
+                  </tr>
+                  <tr class="matrix-row hover-highlight">
+                    <td class="domain-cell">
+                      <span class="domain-tag hover-lift">Business Skills</span>
+                    </td>
+                    <td class="skills-cell">Stakeholder communication, cross-functional alignment, problem framing</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="matrix-footer-note hover-lift">
+              <span class="note-icon">💡</span>
+              <span>Every competency is backed by project case studies and verified certifications below.</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. Skills & Tools Section -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        
+        <div class="section-header scroll-reveal">
+          <span class="section-badge hover-lift">02. Toolkit</span>
+          <h2 class="section-title">Skills & Tools</h2>
+          <p class="section-subtitle">A balanced toolkit designed to extract, model, visualize, and communicate business value.</p>
+        </div>
+
+        <div class="skills-grid">
+          
+          <!-- Card 1: Analytics -->
+          <div class="skill-category-card card card-interactive scroll-reveal">
+            <div class="skill-card-top">
+              <div class="skill-category-icon hover-spin">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10"></path><path d="M12 20V4"></path><path d="M6 20v-6"></path></svg>
+              </div>
+              <div>
+                <h3 class="skill-category-title">Analytics</h3>
+                <span class="skill-category-count">Data Manipulation & Modeling</span>
+              </div>
+            </div>
+            <ul class="skill-items-list">
+              <li class="skill-item hover-lift">
+                <div class="skill-name">Advanced Excel <span class="skill-status-tag">Advanced</span></div>
+                <div class="skill-desc">Pivot Tables, Power Pivot, VLOOKUP/XLOOKUP, INDEX/MATCH, Dynamic Formulas</div>
+              </li>
+              <li class="skill-item hover-lift">
+                <div class="skill-name">SQL / MySQL <span class="skill-status-tag">Proficient</span></div>
+                <div class="skill-desc">Joins, Aggregations, Grouping, Window Functions, Subqueries, CTEs</div>
+              </li>
+              <li class="skill-item hover-lift">
+                <div class="skill-name">Python / Pandas <span class="badge-pill">Foundational</span></div>
+                <div class="skill-desc">Data cleaning, dataframe manipulation, Matplotlib exploratory plotting</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 2: Visualization -->
+          <div class="skill-category-card card card-interactive scroll-reveal">
+            <div class="skill-card-top">
+              <div class="skill-category-icon hover-spin">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+              </div>
+              <div>
+                <h3 class="skill-category-title">Visualization</h3>
+                <span class="skill-category-count">BI & Executive Dashboards</span>
+              </div>
+            </div>
+            <ul class="skill-items-list">
+              <li class="skill-item hover-lift">
+                <div class="skill-name">Microsoft Power BI <span class="skill-status-tag">Certified</span></div>
+                <div class="skill-desc">Power Query ETL, DAX Measures, Star Schema Data Modeling, Drill-Downs</div>
+              </li>
+              <li class="skill-item hover-lift">
+                <div class="skill-name">Tableau <span class="skill-status-tag">Proficient</span></div>
+                <div class="skill-desc">Executive Storyboards, Calculated Fields, Parameterized Views, Filters</div>
+              </li>
+              <li class="skill-item hover-lift">
+                <div class="skill-name">Dashboard UX <span class="skill-status-tag">Design</span></div>
+                <div class="skill-desc">F-pattern layout, low cognitive load, KPI scorecard hierarchy</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 3: Business Analysis -->
+          <div class="skill-category-card card card-interactive scroll-reveal">
+            <div class="skill-card-top">
+              <div class="skill-category-icon hover-spin">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="12 6 12 12 16 14"></polygon></svg>
+              </div>
+              <div>
+                <h3 class="skill-category-title">Business Analysis</h3>
+                <span class="skill-category-count">Problem Solving & Strategy</span>
+              </div>
+            </div>
+            <ul class="skill-items-list">
+              <li class="skill-item hover-lift">
+                <div class="skill-name">KPI Design & Tracking</div>
+                <div class="skill-desc">Defining leading/lagging metrics, performance scorecards, target tracking</div>
+              </li>
+              <li class="skill-item hover-lift">
+                <div class="skill-name">Exploratory Data Analysis (EDA)</div>
+                <div class="skill-desc">Anomaly detection, variance analysis, hypothesis testing & validation</div>
+              </li>
+              <li class="skill-item hover-lift">
+                <div class="skill-name">Segmentation & Root Cause</div>
+                <div class="skill-desc">Behavioral cohorting, RFM analysis, 5-Whys root-cause investigation</div>
+              </li>
+              <li class="skill-item hover-lift">
+                <div class="skill-name">BRD / FRD & Stakeholder Alignment</div>
+                <div class="skill-desc">Translating business needs into structured technical requirements</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 4: Other / Productivity -->
+          <div class="skill-category-card card card-interactive scroll-reveal">
+            <div class="skill-card-top">
+              <div class="skill-category-icon hover-spin">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+              </div>
+              <div>
+                <h3 class="skill-category-title">Tools & Workflows</h3>
+                <span class="skill-category-count">Collaboration & Delivery</span>
+              </div>
+            </div>
+            <ul class="skill-items-list">
+              <li class="skill-item hover-lift">
+                <div class="skill-name">GitHub & Version Control</div>
+                <div class="skill-desc">SQL scripts repository, documentation, structured portfolio repositories</div>
+              </li>
+              <li class="skill-item hover-lift">
+                <div class="skill-name">MS Office 365 Suite</div>
+                <div class="skill-desc">PowerPoint executive decks, Word case studies, Teams collaboration</div>
+              </li>
+              <li class="skill-item hover-lift">
+                <div class="skill-name">AI-Assisted Analytics</div>
+                <div class="skill-desc">Prompt engineering for query optimization, EDA code framing, and research</div>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. Featured Projects Section -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        
+        <div class="section-header scroll-reveal">
+          <span class="section-badge hover-lift">03. Portfolio</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">Deep-dive Business Analyst case studies: Problem → Data → Cleaning → SQL → BI Dashboard → Impact.</p>
+        </div>
+
+        <!-- Flagship Projects Container -->
+        <div class="flagship-projects-list">
+          
+          <!-- FLAGSHIP PROJECT 1: Customer Churn -->
+          <article class="project-card flagship-card card card-interactive scroll-reveal" id="project-churn">
+            <div class="project-header-bar">
+              <div class="project-meta">
+                <span class="project-flagship-badge hover-glow">⭐ Flagship Case Study</span>
+                <span class="project-tools-tag text-mono hover-lift">Excel · SQL · Power BI</span>
+              </div>
+              <span class="dataset-source-tag text-mono">Kaggle Telecom Dataset (~7,043 Records)</span>
+            </div>
+
+            <div class="project-main-content">
+              <h3 class="project-title">Customer Churn & Retention Analysis</h3>
+              
+              <div class="business-question-box hover-lift">
+                <span class="question-label">Core Business Question:</span>
+                <p class="question-text">"Which customers are most likely to churn, why are they leaving, and what can the business do to retain them?"</p>
+              </div>
+
+              <!-- BA Workflow Stepper with Dynamic Hover States -->
+              <div class="workflow-stepper" aria-label="Project Workflow">
+                <div class="step-chip hover-scale"><span>1</span> Kaggle Dataset</div>
+                <div class="step-arrow">→</div>
+                <div class="step-chip hover-scale"><span>2</span> Excel Cleaning & EDA</div>
+                <div class="step-arrow">→</div>
+                <div class="step-chip hover-scale"><span>3</span> SQL Aggregation</div>
+                <div class="step-arrow">→</div>
+                <div class="step-chip hover-scale"><span>4</span> Power BI Dashboard</div>
+                <div class="step-arrow">→</div>
+                <div class="step-chip hover-scale"><span>5</span> Insights & Recommendations</div>
+              </div>
+
+              <!-- Key Summary Bullets with Hover Lift -->
+              <div class="project-summary-bullets">
+                <h4 class="bullets-title">Executive Summary & Key Findings:</h4>
+                <ul class="bullets-list">
+                  <li class="hover-lift">Analyzed <strong>~7,043 customer records</strong> across contract type, tenure, payment method, internet service, and support usage.</li>
+                  <li class="hover-lift">Data cleaning and exploratory analysis performed in Excel using Pivot Tables and comparative analysis to surface churn drivers.</li>
+                  <li class="hover-lift">SQL/MySQL used for structured aggregation, validation, and multidimensional customer segmentation.</li>
+                  <li class="hover-lift">Interactive 6-page Power BI dashboard built for executive monitoring, high-risk cohort isolation, root-cause investigation, and strategic action plans.</li>
+                  <li class="hover-lift"><strong>High-Risk Persona Identified:</strong> Month-to-month contract customers with early tenure (0-11 months), using electronic check payments, lacking value-added services exhibited a <strong>~71.8% churn rate</strong> (435 churned out of 606 customers, accounting for 23.3% of total churn).</li>
+                  <li class="hover-lift"><strong>Strategic Recommendation:</strong> Prioritize targeted retention interventions focused on Online Security (+26.0 pp gap) and Tech Support (+19.4 pp gap) onboarding.</li>
+                </ul>
+              </div>
+
+              <!-- Interactive 6-Sheet Dashboard Screenshots Gallery -->
+              <div class="project-dashboard-gallery hover-glow">
+                <div class="gallery-header-bar">
+                  <div class="gallery-title-area">
+                    <div class="mock-dots">
+                      <span class="mock-dot red"></span>
+                      <span class="mock-dot yellow"></span>
+                      <span class="mock-dot green"></span>
+                    </div>
+                    <span class="gallery-title text-mono">Power BI Report: IBM Telco Customer Churn & Retention Suite</span>
+                  </div>
+                  <div class="gallery-tabs-nav" role="tablist" aria-label="Churn Dashboard Sheet Switcher">
+                    <button class="gallery-tab-btn active" data-sheet="churn-sheet1" role="tab" aria-selected="true">
+                      <span>Sheet 1: Cover & Intro</span>
+                    </button>
+                    <button class="gallery-tab-btn" data-sheet="churn-sheet2" role="tab" aria-selected="false">
+                      <span>Sheet 2: Executive Overview</span>
+                    </button>
+                    <button class="gallery-tab-btn" data-sheet="churn-sheet3" role="tab" aria-selected="false">
+                      <span>Sheet 3: High-Risk Segmentation</span>
+                    </button>
+                    <button class="gallery-tab-btn" data-sheet="churn-sheet4" role="tab" aria-selected="false">
+                      <span>Sheet 4: Root-Cause Deep Dive</span>
+                    </button>
+                    <button class="gallery-tab-btn" data-sheet="churn-sheet5" role="tab" aria-selected="false">
+                      <span>Sheet 5: Recommendations (P1-P4)</span>
+                    </button>
+                    <button class="gallery-tab-btn" data-sheet="churn-sheet6" role="tab" aria-selected="false">
+                      <span>Sheet 6: Strategy & Roadmap</span>
+                    </button>
+                    <button class="gallery-tab-btn" data-sheet="churn-all" role="tab" aria-selected="false">
+                      <span>All 6 Sheets (Grid)</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="gallery-sheets-display">
+                  
+                  <!-- Sheet 1 View: Home & Cover -->
+                  <div class="sheet-display-pane active" id="pane-churn-sheet1">
+                    <div class="dashboard-img-card hover-lift">
+                      <div class="dashboard-img-wrapper" data-lightbox="churn analysis dashboard images/churn-analysis-dashboard-sheet1.png" title="Click to open full-resolution preview">
+                        <img 
+                          src="churn analysis dashboard images/churn-analysis-dashboard-sheet1.png" 
+                          onerror="this.onerror=null; this.src='IMAGES/churn analysis dashboard images/churn-analysis-dashboard-sheet1.png';"
+                          alt="Customer Churn Analysis — Sheet 1: Cover Page & Project Overview" 
+                          class="dashboard-screenshot-img"
+                          loading="lazy"
+                        />
+                        <div class="img-zoom-overlay">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                          <span>Click to Enlarge</span>
+                        </div>
+                      </div>
+                      <div class="dashboard-sheet-caption">
+                        <div class="sheet-kpi-chips">
+                          <span class="chip-kpi text-mono"><strong>Project:</strong> IBM Telco Churn</span>
+                          <span class="chip-kpi text-mono"><strong>Dataset:</strong> 7,043 Customers</span>
+                          <span class="chip-kpi text-mono"><strong>Framework:</strong> EDA → Segmentation → Root Cause → Recommendations</span>
+                          <span class="chip-kpi text-mono text-gold"><strong>Author:</strong> Kaushlendra Saxena</span>
+                        </div>
+                        <p class="sheet-caption-text">
+                          <strong>Sheet 1 Highlights:</strong> Dedicated report landing cockpit outlining the project context, dataset scale (7,043 records), business analytics scope, and interactive report navigation structure.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Sheet 2 View: Executive Overview -->
+                  <div class="sheet-display-pane" id="pane-churn-sheet2">
+                    <div class="dashboard-img-card hover-lift">
+                      <div class="dashboard-img-wrapper" data-lightbox="churn analysis dashboard images/churn-analysis-dashboard-sheet2.png" title="Click to open full-resolution preview">
+                        <img 
+                          src="churn analysis dashboard images/churn-analysis-dashboard-sheet2.png" 
+                          onerror="this.onerror=null; this.src='IMAGES/churn analysis dashboard images/churn-analysis-dashboard-sheet2.png';"
+                          alt="Customer Churn Analysis — Sheet 2: Executive Overview" 
+                          class="dashboard-screenshot-img"
+                          loading="lazy"
+                        />
+                        <div class="img-zoom-overlay">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                          <span>Click to Enlarge</span>
+                        </div>
+                      </div>
+                      <div class="dashboard-sheet-caption">
+                        <div class="sheet-kpi-chips">
+                          <span class="chip-kpi text-mono"><strong>Total Base:</strong> 7,043</span>
+                          <span class="chip-kpi text-mono"><strong>Churned:</strong> 1,869 (26.5%)</span>
+                          <span class="chip-kpi text-mono"><strong>Retained:</strong> 5,174</span>
+                          <span class="chip-kpi text-mono"><strong>Avg Monthly:</strong> $64.76</span>
+                          <span class="chip-kpi text-mono text-gold"><strong>Avg Tenure:</strong> 32.37 Mo</span>
+                        </div>
+                        <p class="sheet-caption-text">
+                          <strong>Sheet 2 Highlights:</strong> Macro diagnostic scorecard assessing problem severity. Reveals sharp contrast between month-to-month contracts (42.7% churn) vs. 1-year (11.3%) and 2-year (2.8%), and fiber optic subscriptions (41.9% churn).
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Sheet 3 View: High-Risk Segmentation -->
+                  <div class="sheet-display-pane" id="pane-churn-sheet3">
+                    <div class="dashboard-img-card hover-lift">
+                      <div class="dashboard-img-wrapper" data-lightbox="churn analysis dashboard images/churn-analysis-dashboard-sheet3.png" title="Click to open full-resolution preview">
+                        <img 
+                          src="churn analysis dashboard images/churn-analysis-dashboard-sheet3.png" 
+                          onerror="this.onerror=null; this.src='IMAGES/churn analysis dashboard images/churn-analysis-dashboard-sheet3.png';"
+                          alt="Customer Churn Analysis — Sheet 3: High-Risk Customer Segmentation" 
+                          class="dashboard-screenshot-img"
+                          loading="lazy"
+                        />
+                        <div class="img-zoom-overlay">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                          <span>Click to Enlarge</span>
+                        </div>
+                      </div>
+                      <div class="dashboard-sheet-caption">
+                        <div class="sheet-kpi-chips">
+                          <span class="chip-kpi text-mono"><strong>Electronic Check:</strong> 45.3% Churn</span>
+                          <span class="chip-kpi text-mono"><strong>0-11 Mo Tenure:</strong> 48.3% Churn</span>
+                          <span class="chip-kpi text-mono text-gold"><strong>High-Risk Persona:</strong> 71.8% Churn</span>
+                        </div>
+                        <p class="sheet-caption-text">
+                          <strong>Sheet 3 Highlights:</strong> Multi-variable cohort analysis pinpointing the highest-risk persona: Month-to-Month + Electronic Check + 0–11 Months Tenure + Fiber Optic exhibiting a staggering 71.8% churn rate.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Sheet 4 View: Root-Cause Investigation -->
+                  <div class="sheet-display-pane" id="pane-churn-sheet4">
+                    <div class="dashboard-img-card hover-lift">
+                      <div class="dashboard-img-wrapper" data-lightbox="churn analysis dashboard images/churn-analysis-dashboard-sheet4.png" title="Click to open full-resolution preview">
+                        <img 
+                          src="churn analysis dashboard images/churn-analysis-dashboard-sheet4.png" 
+                          onerror="this.onerror=null; this.src='IMAGES/churn analysis dashboard images/churn-analysis-dashboard-sheet4.png';"
+                          alt="Customer Churn Analysis — Sheet 4: Root-Cause Investigation" 
+                          class="dashboard-screenshot-img"
+                          loading="lazy"
+                        />
+                        <div class="img-zoom-overlay">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                          <span>Click to Enlarge</span>
+                        </div>
+                      </div>
+                      <div class="dashboard-sheet-caption">
+                        <div class="sheet-kpi-chips">
+                          <span class="chip-kpi text-mono text-gold"><strong>Online Security Gap:</strong> 26.0 pp</span>
+                          <span class="chip-kpi text-mono text-gold"><strong>Tech Support Gap:</strong> 19.4 pp</span>
+                          <span class="chip-kpi text-mono"><strong>Persona Volume:</strong> 606 Customers</span>
+                          <span class="chip-kpi text-mono"><strong>Persona Churned:</strong> 435 (23.3% of Total)</span>
+                        </div>
+                        <p class="sheet-caption-text">
+                          <strong>Sheet 4 Highlights:</strong> Service-level driver analysis. Absence of Online Security (73.7% vs. 47.7%) and Tech Support (73.1% vs. 53.7%) create massive 26.0 and 19.4 percentage-point churn differentials in the high-risk cohort.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Sheet 5 View: Business Recommendations Part 1 -->
+                  <div class="sheet-display-pane" id="pane-churn-sheet5">
+                    <div class="dashboard-img-card hover-lift">
+                      <div class="dashboard-img-wrapper" data-lightbox="churn analysis dashboard images/churn-analysis-dashboard-sheet5.png" title="Click to open full-resolution preview">
+                        <img 
+                          src="churn analysis dashboard images/churn-analysis-dashboard-sheet5.png" 
+                          onerror="this.onerror=null; this.src='IMAGES/churn analysis dashboard images/churn-analysis-dashboard-sheet5.png';"
+                          alt="Customer Churn Analysis — Sheet 5: Business Recommendations (Part 1)" 
+                          class="dashboard-screenshot-img"
+                          loading="lazy"
+                        />
+                        <div class="img-zoom-overlay">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                          <span>Click to Enlarge</span>
+                        </div>
+                      </div>
+                      <div class="dashboard-sheet-caption">
+                        <div class="sheet-kpi-chips">
+                          <span class="chip-kpi text-mono"><strong>Priority 1:</strong> Online Security Bundles</span>
+                          <span class="chip-kpi text-mono"><strong>Priority 2:</strong> Proactive Tech Support</span>
+                          <span class="chip-kpi text-mono"><strong>Priority 3:</strong> 0-11 Mo Onboarding</span>
+                          <span class="chip-kpi text-mono text-gold"><strong>Priority 4:</strong> Contract Migration</span>
+                        </div>
+                        <p class="sheet-caption-text">
+                          <strong>Sheet 5 Highlights:</strong> Evidence-based business intervention roadmap addressing the root drivers with concrete tactical initiatives for onboarding check-ins, security trial activations, and long-term contract incentives.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Sheet 6 View: Business Recommendations Part 2 & Strategy -->
+                  <div class="sheet-display-pane" id="pane-churn-sheet6">
+                    <div class="dashboard-img-card hover-lift">
+                      <div class="dashboard-img-wrapper" data-lightbox="churn analysis dashboard images/churn-analysis-dashboard-sheet6.png" title="Click to open full-resolution preview">
+                        <img 
+                          src="churn analysis dashboard images/churn-analysis-dashboard-sheet6.png" 
+                          onerror="this.onerror=null; this.src='IMAGES/churn analysis dashboard images/churn-analysis-dashboard-sheet6.png';"
+                          alt="Customer Churn Analysis — Sheet 6: Strategic Retention Roadmap" 
+                          class="dashboard-screenshot-img"
+                          loading="lazy"
+                        />
+                        <div class="img-zoom-overlay">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                          <span>Click to Enlarge</span>
+                        </div>
+                      </div>
+                      <div class="dashboard-sheet-caption">
+                        <div class="sheet-kpi-chips">
+                          <span class="chip-kpi text-mono"><strong>Priority 5:</strong> Auto-Pay Migration (45.3% Churn)</span>
+                          <span class="chip-kpi text-mono"><strong>Monitoring:</strong> Backup & Device Protection</span>
+                          <span class="chip-kpi text-mono text-gold"><strong>Strategy:</strong> 6-Step Implementation Framework</span>
+                        </div>
+                        <p class="sheet-caption-text">
+                          <strong>Sheet 6 Highlights:</strong> Automated payment adoption strategies (reducing high-friction electronic checks) and the structured 6-point operational lifecycle intervention framework.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- All Sheets View: 6-Card Grid -->
+                  <div class="sheet-display-pane" id="pane-churn-all">
+                    <div class="all-sheets-grid">
+                      
+                      <div class="dashboard-img-card hover-lift">
+                        <div class="dual-card-title text-mono">Sheet 1: Cover & Intro</div>
+                        <div class="dashboard-img-wrapper" data-lightbox="churn analysis dashboard images/churn-analysis-dashboard-sheet1.png">
+                          <img src="churn analysis dashboard images/churn-analysis-dashboard-sheet1.png" onerror="this.onerror=null; this.src='IMAGES/churn analysis dashboard images/churn-analysis-dashboard-sheet1.png';" alt="Sheet 1: Cover" class="dashboard-screenshot-img" loading="lazy" />
+                          <div class="img-zoom-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg><span>Enlarge</span></div>
+                        </div>
+                      </div>
+
+                      <div class="dashboard-img-card hover-lift">
+                        <div class="dual-card-title text-mono">Sheet 2: Executive Overview (26.5% Churn)</div>
+                        <div class="dashboard-img-wrapper" data-lightbox="churn analysis dashboard images/churn-analysis-dashboard-sheet2.png">
+                          <img src="churn analysis dashboard images/churn-analysis-dashboard-sheet2.png" onerror="this.onerror=null; this.src='IMAGES/churn analysis dashboard images/churn-analysis-dashboard-sheet2.png';" alt="Sheet 2: Overview" class="dashboard-screenshot-img" loading="lazy" />
+                          <div class="img-zoom-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg><span>Enlarge</span></div>
+                        </div>
+                      </div>
+
+                      <div class="dashboard-img-card hover-lift">
+                        <div class="dual-card-title text-mono">Sheet 3: High-Risk Segmentation (71.8%)</div>
+                        <div class="dashboard-img-wrapper" data-lightbox="churn analysis dashboard images/churn-analysis-dashboard-sheet3.png">
+                          <img src="churn analysis dashboard images/churn-analysis-dashboard-sheet3.png" onerror="this.onerror=null; this.src='IMAGES/churn analysis dashboard images/churn-analysis-dashboard-sheet3.png';" alt="Sheet 3: Segmentation" class="dashboard-screenshot-img" loading="lazy" />
+                          <div class="img-zoom-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg><span>Enlarge</span></div>
+                        </div>
+                      </div>
+
+                      <div class="dashboard-img-card hover-lift">
+                        <div class="dual-card-title text-mono">Sheet 4: Root-Cause Investigation</div>
+                        <div class="dashboard-img-wrapper" data-lightbox="churn analysis dashboard images/churn-analysis-dashboard-sheet4.png">
+                          <img src="churn analysis dashboard images/churn-analysis-dashboard-sheet4.png" onerror="this.onerror=null; this.src='IMAGES/churn analysis dashboard images/churn-analysis-dashboard-sheet4.png';" alt="Sheet 4: Root Cause" class="dashboard-screenshot-img" loading="lazy" />
+                          <div class="img-zoom-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg><span>Enlarge</span></div>
+                        </div>
+                      </div>
+
+                      <div class="dashboard-img-card hover-lift">
+                        <div class="dual-card-title text-mono">Sheet 5: Recommendations (Priorities 1-4)</div>
+                        <div class="dashboard-img-wrapper" data-lightbox="churn analysis dashboard images/churn-analysis-dashboard-sheet5.png">
+                          <img src="churn analysis dashboard images/churn-analysis-dashboard-sheet5.png" onerror="this.onerror=null; this.src='IMAGES/churn analysis dashboard images/churn-analysis-dashboard-sheet5.png';" alt="Sheet 5: Recommendations" class="dashboard-screenshot-img" loading="lazy" />
+                          <div class="img-zoom-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg><span>Enlarge</span></div>
+                        </div>
+                      </div>
+
+                      <div class="dashboard-img-card hover-lift">
+                        <div class="dual-card-title text-mono">Sheet 6: Retention Strategy & Roadmap</div>
+                        <div class="dashboard-img-wrapper" data-lightbox="churn analysis dashboard images/churn-analysis-dashboard-sheet6.png">
+                          <img src="churn analysis dashboard images/churn-analysis-dashboard-sheet6.png" onerror="this.onerror=null; this.src='IMAGES/churn analysis dashboard images/churn-analysis-dashboard-sheet6.png';" alt="Sheet 6: Roadmap" class="dashboard-screenshot-img" loading="lazy" />
+                          <div class="img-zoom-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg><span>Enlarge</span></div>
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+              <!-- Accordion Toggle Button for Full 11-Step Case Study -->
+              <div class="case-study-toggle-wrapper">
+                <button class="btn btn-primary accordion-btn hover-glow" data-target="churn-case-study" aria-expanded="false" aria-controls="churn-case-study">
+                  <span class="btn-text">View Full 11-Step Business Analyst Case Study</span>
+                  <svg class="accordion-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
+                </button>
+              </div>
+
+              <!-- 11-Step Case Study Accordion Content -->
+              <div class="case-study-drawer" id="churn-case-study" hidden>
+                <div class="case-study-content">
+                  
+                  <div class="case-study-header-intro">
+                    <span class="case-study-badge text-mono">Structured BA Framework · 11 Steps</span>
+                    <h4 class="case-study-title">Comprehensive Case Study Walkthrough</h4>
+                  </div>
+
+                  <div class="steps-timeline">
+                    
+                    <!-- Step 1 -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">01</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Business Problem</h5>
+                        <p>Customer churn directly erodes recurring subscription revenue and drives up Customer Acquisition Cost (CAC). Management needed visibility into why customers were canceling subscriptions and how to proactively intervene.</p>
+                      </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">02</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Business Objective</h5>
+                        <p>Pinpoint the operational and behavioral attributes driving churn, segment customer risk tiers, and establish a data-backed retention intervention strategy.</p>
+                      </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">03</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Data Understanding</h5>
+                        <p>Evaluated a telecom customer dataset (~7,043 rows, 21 columns) containing demographic data, account information (tenure, contract type, paperless billing, payment method), service subscriptions (fiber optic, DSL, tech support, online security), and monthly/total charges.</p>
+                      </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">04</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Data Cleaning</h5>
+                        <p>Handled empty string values in <code>TotalCharges</code> (11 records where tenure was 0 months), coerced types to numeric currency, standardized categorical variables (e.g., "No internet service" to standardized flags), and verified zero duplicate customer IDs.</p>
+                      </div>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">05</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Exploratory Data Analysis (EDA)</h5>
+                        <p>Created Excel Pivot Tables and comparative charts to uncover initial relationships. Discovered that overall churn stood at ~26.5%, but churn among 1-year and 2-year contract holders was below 12%, whereas month-to-month contracts represented over 88% of all churned customers.</p>
+                      </div>
+                    </div>
+
+                    <!-- Step 6 with Interactive Copy Button -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">06</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">SQL Investigation</h5>
+                        <p>Imported cleaned data into MySQL to run multi-variable aggregation queries, analyzing the combined interaction between contract duration, payment method, tenure bins, and tech support adoption:</p>
+                        <div class="code-snippet-box text-mono">
+                          <div class="code-header-bar">
+                            <span class="code-lang">MySQL Sample Query</span>
+                            <button class="copy-query-btn hover-lift" data-code="SELECT Contract, PaymentMethod, TechSupport, COUNT(*) AS Total_Customers, SUM(CASE WHEN Churn = 'Yes' THEN 1 ELSE 0 END) AS Churned_Customers, ROUND(100.0 * SUM(CASE WHEN Churn = 'Yes' THEN 1 ELSE 0 END) / COUNT(*), 2) AS Churn_Rate_Pct FROM telecom_churn GROUP BY Contract, PaymentMethod, TechSupport HAVING COUNT(*) > 50 ORDER BY Churn_Rate_Pct DESC;">
+                              <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                              <span>Copy Query</span>
+                            </button>
+                          </div>
+                          <code>SELECT Contract, PaymentMethod, TechSupport,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;COUNT(*) AS Total_Customers,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SUM(CASE WHEN Churn = 'Yes' THEN 1 ELSE 0 END) AS Churned_Customers,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ROUND(100.0 * SUM(CASE WHEN Churn = 'Yes' THEN 1 ELSE 0 END) / COUNT(*), 2) AS Churn_Rate_Pct<br>FROM telecom_churn<br>GROUP BY Contract, PaymentMethod, TechSupport<br>HAVING COUNT(*) > 50<br>ORDER BY Churn_Rate_Pct DESC;</code>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Step 7: Multi-Sheet Power BI Dashboard Showcase Embed -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">07</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Dashboard / Visualization</h5>
+                        <p>Engineered an interactive 6-page Power BI executive suite designed with custom KPI cards, dynamic parameter slicers, and deep-dive root cause drill-downs across customer segments and service packages:</p>
+                        
+                        <!-- Embedded Multi-Sheet Grid inside Case Study -->
+                        <div class="cs-dashboard-embed-grid">
+                          
+                          <!-- Sheet 2 Embed: Executive Overview -->
+                          <div class="cs-embed-card card hover-glow">
+                            <div class="cs-embed-header">
+                              <span class="badge-dot"></span>
+                              <span class="text-mono">Sheet 2: Executive Overview & Problem Scale</span>
+                            </div>
+                            <div class="dashboard-img-wrapper" data-lightbox="churn analysis dashboard images/churn-analysis-dashboard-sheet2.png" title="Click to enlarge">
+                              <img 
+                                src="churn analysis dashboard images/churn-analysis-dashboard-sheet2.png" 
+                                onerror="this.onerror=null; this.src='IMAGES/churn analysis dashboard images/churn-analysis-dashboard-sheet2.png';"
+                                alt="Power BI Dashboard Sheet 2: Executive Overview" 
+                                class="dashboard-screenshot-img"
+                                loading="lazy"
+                              />
+                              <div class="img-zoom-overlay">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                                <span>Enlarge Sheet 2</span>
+                              </div>
+                            </div>
+                            <div class="cs-embed-footer text-mono">
+                              <span>Total Base: <strong>7,043</strong></span> · 
+                              <span>Churn Count: <strong>1,869</strong></span> · 
+                              <span>Overall Churn: <strong>26.5%</strong></span>
+                            </div>
+                          </div>
+
+                          <!-- Sheet 3 Embed: High-Risk Segmentation -->
+                          <div class="cs-embed-card card hover-glow">
+                            <div class="cs-embed-header">
+                              <span class="badge-dot" style="background-color: var(--accent-gold); box-shadow: 0 0 8px var(--accent-gold);"></span>
+                              <span class="text-mono">Sheet 3: High-Risk Cohort Isolation (71.8%)</span>
+                            </div>
+                            <div class="dashboard-img-wrapper" data-lightbox="churn analysis dashboard images/churn-analysis-dashboard-sheet3.png" title="Click to enlarge">
+                              <img 
+                                src="churn analysis dashboard images/churn-analysis-dashboard-sheet3.png" 
+                                onerror="this.onerror=null; this.src='IMAGES/churn analysis dashboard images/churn-analysis-dashboard-sheet3.png';"
+                                alt="Power BI Dashboard Sheet 3: High-Risk Segmentation" 
+                                class="dashboard-screenshot-img"
+                                loading="lazy"
+                              />
+                              <div class="img-zoom-overlay">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                                <span>Enlarge Sheet 3</span>
+                              </div>
+                            </div>
+                            <div class="cs-embed-footer text-mono">
+                              <span>Electronic Check: <strong>45.3%</strong></span> · 
+                              <span>0-11 Mo Tenure: <strong>48.3%</strong></span> · 
+                              <span>Risk Peak: <strong>71.8%</strong></span>
+                            </div>
+                          </div>
+
+                          <!-- Sheet 4 Embed: Root-Cause Analysis -->
+                          <div class="cs-embed-card card hover-glow">
+                            <div class="cs-embed-header">
+                              <span class="badge-dot"></span>
+                              <span class="text-mono">Sheet 4: Service Gap Root-Cause Analysis</span>
+                            </div>
+                            <div class="dashboard-img-wrapper" data-lightbox="churn analysis dashboard images/churn-analysis-dashboard-sheet4.png" title="Click to enlarge">
+                              <img 
+                                src="churn analysis dashboard images/churn-analysis-dashboard-sheet4.png" 
+                                onerror="this.onerror=null; this.src='IMAGES/churn analysis dashboard images/churn-analysis-dashboard-sheet4.png';"
+                                alt="Power BI Dashboard Sheet 4: Root-Cause Investigation" 
+                                class="dashboard-screenshot-img"
+                                loading="lazy"
+                              />
+                              <div class="img-zoom-overlay">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                                <span>Enlarge Sheet 4</span>
+                              </div>
+                            </div>
+                            <div class="cs-embed-footer text-mono">
+                              <span>Security Gap: <strong>26.0 pp</strong></span> · 
+                              <span>Support Gap: <strong>19.4 pp</strong></span> · 
+                              <span>Cohort Churn: <strong>435</strong></span>
+                            </div>
+                          </div>
+
+                          <!-- Sheet 5 Embed: Strategic Recommendations -->
+                          <div class="cs-embed-card card hover-glow">
+                            <div class="cs-embed-header">
+                              <span class="badge-dot" style="background-color: var(--accent-green); box-shadow: 0 0 8px var(--accent-green);"></span>
+                              <span class="text-mono">Sheet 5: Actionable Business Interventions</span>
+                            </div>
+                            <div class="dashboard-img-wrapper" data-lightbox="churn analysis dashboard images/churn-analysis-dashboard-sheet5.png" title="Click to enlarge">
+                              <img 
+                                src="churn analysis dashboard images/churn-analysis-dashboard-sheet5.png" 
+                                onerror="this.onerror=null; this.src='IMAGES/churn analysis dashboard images/churn-analysis-dashboard-sheet5.png';"
+                                alt="Power BI Dashboard Sheet 5: Business Recommendations" 
+                                class="dashboard-screenshot-img"
+                                loading="lazy"
+                              />
+                              <div class="img-zoom-overlay">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                                <span>Enlarge Sheet 5</span>
+                              </div>
+                            </div>
+                            <div class="cs-embed-footer text-mono">
+                              <span>Priorities: <strong>1 to 4</strong></span> · 
+                              <span>Onboarding & Security Trials</span>
+                            </div>
+                          </div>
+
+                        </div>
+
+                      </div>
+                    </div>
+
+                    <!-- Step 8 -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">08</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Key Insights</h5>
+                        <p><strong>Churn concentrated heavily among month-to-month, early-tenure customers paying by electronic check with no value-added services.</strong> In contrast, customers who opted for long-term contracts and enrolled in security/support packages exhibited high stability.</p>
+                      </div>
+                    </div>
+
+                    <!-- Step 9 -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">09</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Root Cause Analysis</h5>
+                        <p>Identified strong association patterns (not proven causation) linking short tenure, friction-heavy payment methods (electronic check vs. automated billing), lack of onboarding support, and higher churn propensity.</p>
+                      </div>
+                    </div>
+
+                    <!-- Step 10 -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">10</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Business Recommendations</h5>
+                        <p>Prioritize early-tenure, month-to-month, electronic-check customers lacking add-on services for targeted retention outreach. Specific initiatives include: introductory bundled security trials, automated payment conversion incentives, and targeted 30/60/90-day onboarding check-ins.</p>
+                      </div>
+                    </div>
+
+                    <!-- Step 11 -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">11</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Expected Business Impact</h5>
+                        <p>A focused retention program on this ~71.8%-churn persona should reduce preventable churn more efficiently than broad, untargeted retention spend across the entire customer base.</p>
+                      </div>
+                    </div>
+
+                  </div>
+
+                  <div class="case-study-footer">
+                    <button class="btn btn-outline btn-sm accordion-close-btn hover-lift" data-target="churn-case-study">Collapse Case Study ↑</button>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+          </article>
+
+
+          <!-- FLAGSHIP PROJECT 2: Retail Sales & Profitability -->
+          <article class="project-card flagship-card card card-interactive scroll-reveal" id="project-retail">
+            <div class="project-header-bar">
+              <div class="project-meta">
+                <span class="project-flagship-badge hover-glow">⭐ Flagship Case Study</span>
+                <span class="project-tools-tag text-mono hover-lift">Excel · SQL · Power BI</span>
+              </div>
+              <span class="dataset-source-tag text-mono">Kaggle Superstore Dataset (~10,000 Records)</span>
+            </div>
+
+            <div class="project-main-content">
+              <h3 class="project-title">Retail Sales & Profitability Analysis</h3>
+              
+              <div class="business-question-box hover-lift">
+                <span class="question-label">Core Business Question:</span>
+                <p class="question-text">"How can a retail company improve sales and profitability while controlling the impact of discounts?"</p>
+              </div>
+
+              <!-- BA Workflow Stepper -->
+              <div class="workflow-stepper" aria-label="Project Workflow">
+                <div class="step-chip hover-scale"><span>1</span> Kaggle Dataset</div>
+                <div class="step-arrow">→</div>
+                <div class="step-chip hover-scale"><span>2</span> Excel Cleaning & EDA</div>
+                <div class="step-arrow">→</div>
+                <div class="step-chip hover-scale"><span>3</span> SQL Aggregation</div>
+                <div class="step-arrow">→</div>
+                <div class="step-chip hover-scale"><span>4</span> Power BI Dashboard</div>
+                <div class="step-arrow">→</div>
+                <div class="step-chip hover-scale"><span>5</span> Insights & Recommendations</div>
+              </div>
+
+              <!-- Key Summary Bullets -->
+              <div class="project-summary-bullets">
+                <h4 class="bullets-title">Executive Summary & Key Findings:</h4>
+                <ul class="bullets-list">
+                  <li class="hover-lift">Analyzed <strong>~10,000 transactional records</strong> from the Kaggle Superstore dataset across sales, profitability, region, category, and customer segment.</li>
+                  <li class="hover-lift">Data cleaning and exploratory analysis performed in Excel using Pivot Tables and comparative analysis.</li>
+                  <li class="hover-lift">Cleaned dataset imported into MySQL; analytical SQL queries built to validate regional, category, segment, and discount-related performance.</li>
+                  <li class="hover-lift">Interactive Power BI dashboard built with dual-sheet views to visualize financial distributions and discount sensitivity.</li>
+                  <li class="hover-lift"><strong>Key Discovery:</strong> The <strong>West region</strong> led on total sales ($725K+), and <strong>Technology</strong> was the strongest category by profitability ($145.46K / 50.7%).</li>
+                  <li class="hover-lift"><strong>Discount Governance Anomaly:</strong> Orders discounted above <strong>30%</strong> were strongly associated with loss-making transactions (Tables: -$17.7K, Bookcases: -$3.4K).</li>
+                  <li class="hover-lift"><strong>Recommendation:</strong> Implement controlled, threshold-based discounting rather than blanket high discounts.</li>
+                </ul>
+              </div>
+
+              <!-- Interactive Dashboard Screenshots Gallery -->
+              <div class="project-dashboard-gallery hover-glow">
+                <div class="gallery-header-bar">
+                  <div class="gallery-title-area">
+                    <div class="mock-dots">
+                      <span class="mock-dot red"></span>
+                      <span class="mock-dot yellow"></span>
+                      <span class="mock-dot green"></span>
+                    </div>
+                    <span class="gallery-title text-mono">Power BI Report: Retail Sales Analytics Dashboard</span>
+                  </div>
+                  <div class="gallery-tabs-nav" role="tablist" aria-label="Retail Dashboard Sheet Switcher">
+                    <button class="gallery-tab-btn active" data-sheet="retail-sheet1" role="tab" aria-selected="true">
+                      <span>Sheet 1: Executive Sales Overview</span>
+                    </button>
+                    <button class="gallery-tab-btn" data-sheet="retail-sheet2" role="tab" aria-selected="false">
+                      <span>Sheet 2: Profitability & Discounts</span>
+                    </button>
+                    <button class="gallery-tab-btn" data-sheet="retail-both" role="tab" aria-selected="false">
+                      <span>Dual View (Side-by-Side)</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="gallery-sheets-display">
+                  <!-- Sheet 1 View -->
+                  <div class="sheet-display-pane active" id="pane-retail-sheet1">
+                    <div class="dashboard-img-card hover-lift">
+                      <div class="dashboard-img-wrapper" data-lightbox="retail sales dashboard images/retail-sales-dashboard-sheet1.png" title="Click to open full-resolution preview">
+                        <img 
+                          src="retail sales dashboard images/retail-sales-dashboard-sheet1.png" 
+                          onerror="this.onerror=null; this.src='IMAGES/retail sales dashboard images/retail-sales-dashboard-sheet1.png';"
+                          alt="Retail Sales Analytics Dashboard — Sheet 1: Executive Sales Overview" 
+                          class="dashboard-screenshot-img"
+                          loading="lazy"
+                        />
+                        <div class="img-zoom-overlay">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                          <span>Click to Enlarge</span>
+                        </div>
+                      </div>
+                      <div class="dashboard-sheet-caption">
+                        <div class="sheet-kpi-chips">
+                          <span class="chip-kpi text-mono"><strong>Sales:</strong> $2.30M</span>
+                          <span class="chip-kpi text-mono"><strong>Profit:</strong> $286.40K</span>
+                          <span class="chip-kpi text-mono"><strong>Orders:</strong> 5,009</span>
+                          <span class="chip-kpi text-mono text-gold"><strong>Margin:</strong> 12.47%</span>
+                        </div>
+                        <p class="sheet-caption-text">
+                          <strong>Sheet 1 Highlights:</strong> Executive performance overview across sales regions (West leading), product categories (Technology highest volume), top 10 revenue-generating products, and multi-year monthly sales trajectory.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Sheet 2 View -->
+                  <div class="sheet-display-pane" id="pane-retail-sheet2">
+                    <div class="dashboard-img-card hover-lift">
+                      <div class="dashboard-img-wrapper" data-lightbox="retail sales dashboard images/retail-sales-dashboard-sheet2.png" title="Click to open full-resolution preview">
+                        <img 
+                          src="retail sales dashboard images/retail-sales-dashboard-sheet2.png" 
+                          onerror="this.onerror=null; this.src='IMAGES/retail sales dashboard images/retail-sales-dashboard-sheet2.png';"
+                          alt="Retail Sales Analytics Dashboard — Sheet 2: Profitability & Discount Breakdown" 
+                          class="dashboard-screenshot-img"
+                          loading="lazy"
+                        />
+                        <div class="img-zoom-overlay">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                          <span>Click to Enlarge</span>
+                        </div>
+                      </div>
+                      <div class="dashboard-sheet-caption">
+                        <div class="sheet-kpi-chips">
+                          <span class="chip-kpi text-mono text-gold"><strong>Loss States:</strong> 10 States</span>
+                          <span class="chip-kpi text-mono"><strong>Avg Discount:</strong> 0.16</span>
+                          <span class="chip-kpi text-mono"><strong>Top State:</strong> California ($76.3K)</span>
+                          <span class="chip-kpi text-mono"><strong>Tech Profit:</strong> 50.7% Share</span>
+                        </div>
+                        <p class="sheet-caption-text">
+                          <strong>Sheet 2 Highlights:</strong> Deep-dive diagnostic analysis into profit by category (Donut), segment volumes (Consumer lead), state-level profitability, Profit vs. Discount loss cliff, and sub-category profit erosion in Tables and Bookcases.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Dual View (Side-by-Side) -->
+                  <div class="sheet-display-pane" id="pane-retail-both">
+                    <div class="dual-sheets-grid">
+                      <div class="dashboard-img-card hover-lift">
+                        <div class="dual-card-title text-mono">Sheet 1: Executive Sales Overview</div>
+                        <div class="dashboard-img-wrapper" data-lightbox="retail sales dashboard images/retail-sales-dashboard-sheet1.png">
+                          <img 
+                            src="retail sales dashboard images/retail-sales-dashboard-sheet1.png" 
+                            onerror="this.onerror=null; this.src='IMAGES/retail sales dashboard images/retail-sales-dashboard-sheet1.png';"
+                            alt="Sheet 1: Sales Overview" 
+                            class="dashboard-screenshot-img"
+                            loading="lazy"
+                          />
+                          <div class="img-zoom-overlay">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                            <span>Enlarge Sheet 1</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="dashboard-img-card hover-lift">
+                        <div class="dual-card-title text-mono">Sheet 2: Profitability & Discount Sensitivity</div>
+                        <div class="dashboard-img-wrapper" data-lightbox="retail sales dashboard images/retail-sales-dashboard-sheet2.png">
+                          <img 
+                            src="retail sales dashboard images/retail-sales-dashboard-sheet2.png" 
+                            onerror="this.onerror=null; this.src='IMAGES/retail sales dashboard images/retail-sales-dashboard-sheet2.png';"
+                            alt="Sheet 2: Profitability Breakdown" 
+                            class="dashboard-screenshot-img"
+                            loading="lazy"
+                          />
+                          <div class="img-zoom-overlay">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                            <span>Enlarge Sheet 2</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Accordion Toggle Button for Full 11-Step Case Study -->
+              <div class="case-study-toggle-wrapper">
+                <button class="btn btn-primary accordion-btn hover-glow" data-target="retail-case-study" aria-expanded="false" aria-controls="retail-case-study">
+                  <span class="btn-text">View Full 11-Step Business Analyst Case Study</span>
+                  <svg class="accordion-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
+                </button>
+              </div>
+
+              <!-- 11-Step Case Study Accordion Content -->
+              <div class="case-study-drawer" id="retail-case-study" hidden>
+                <div class="case-study-content">
+                  
+                  <div class="case-study-header-intro">
+                    <span class="case-study-badge text-mono">Structured BA Framework · 11 Steps</span>
+                    <h4 class="case-study-title">Comprehensive Case Study Walkthrough</h4>
+                  </div>
+
+                  <div class="steps-timeline">
+                    
+                    <!-- Step 1 -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">01</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Business Problem</h5>
+                        <p>While top-line gross revenue showed consistent quarterly growth, net profit margins were stagnating due to uncalibrated discounting policies across retail regions and product sub-categories.</p>
+                      </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">02</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Business Objective</h5>
+                        <p>Analyze transaction-level profitability across geographic regions, product categories, and discount tiers to establish sustainable discount governance and margin protection guidelines.</p>
+                      </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">03</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Data Understanding</h5>
+                        <p>Evaluated ~10,000 transaction records spanning 4 years with attributes including Order ID, Order Date, Ship Mode, Customer Segment, Region, State, Category, Sub-Category, Sales, Quantity, Discount, and Profit.</p>
+                      </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">04</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Data Cleaning</h5>
+                        <p>Audited data types in Excel, verified negative profit rows for legitimate returns/markdowns, removed redundant formatting, and checked integrity across date ranges and currency fields.</p>
+                      </div>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">05</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Exploratory Data Analysis (EDA)</h5>
+                        <p>Built Excel Pivot Tables breaking down Sales vs. Profit ratios by Region and Sub-Category. Uncovered that the Furniture category suffered from low margins despite high sales volume, heavily driven by steep discounts on Tables and Bookcases.</p>
+                      </div>
+                    </div>
+
+                    <!-- Step 6 with Copy Button -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">06</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">SQL Investigation</h5>
+                        <p>Queried MySQL to segment profit margins across custom discount buckets (0%, 1-20%, 21-30%, >30%):</p>
+                        <div class="code-snippet-box text-mono">
+                          <div class="code-header-bar">
+                            <span class="code-lang">MySQL Sample Query</span>
+                            <button class="copy-query-btn hover-lift" data-code="SELECT CASE WHEN Discount = 0 THEN '0% No Discount' WHEN Discount <= 0.20 THEN '1% - 20%' WHEN Discount <= 0.30 THEN '21% - 30%' ELSE '> 30% High Discount' END AS Discount_Bracket, COUNT(*) AS Order_Count, ROUND(SUM(Sales), 2) AS Total_Sales, ROUND(SUM(Profit), 2) AS Total_Profit, ROUND(100.0 * SUM(Profit) / SUM(Sales), 2) AS Profit_Margin_Pct FROM superstore_orders GROUP BY Discount_Bracket ORDER BY Profit_Margin_Pct DESC;">
+                              <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                              <span>Copy Query</span>
+                            </button>
+                          </div>
+                          <code>SELECT <br>&nbsp;&nbsp;CASE <br>&nbsp;&nbsp;&nbsp;&nbsp;WHEN Discount = 0 THEN '0% No Discount'<br>&nbsp;&nbsp;&nbsp;&nbsp;WHEN Discount <= 0.20 THEN '1% - 20%'<br>&nbsp;&nbsp;&nbsp;&nbsp;WHEN Discount <= 0.30 THEN '21% - 30%'<br>&nbsp;&nbsp;&nbsp;&nbsp;ELSE '> 30% High Discount'<br>&nbsp;&nbsp;END AS Discount_Bracket,<br>&nbsp;&nbsp;COUNT(*) AS Order_Count,<br>&nbsp;&nbsp;ROUND(SUM(Sales), 2) AS Total_Sales,<br>&nbsp;&nbsp;ROUND(SUM(Profit), 2) AS Total_Profit,<br>&nbsp;&nbsp;ROUND(100.0 * SUM(Profit) / SUM(Sales), 2) AS Profit_Margin_Pct<br>FROM superstore_orders<br>GROUP BY Discount_Bracket<br>ORDER BY Profit_Margin_Pct DESC;</code>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Step 7: Dual-Sheet Power BI Dashboard Showcase -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">07</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Dashboard / Visualization</h5>
+                        <p>Engineered an interactive 2-page Power BI executive suite designed with an executive dark theme, neon telemetry glow, and structured navigation hierarchy for both high-level leadership and granular merchandise planners:</p>
+                        
+                        <!-- Embedded Dual Sheet Showcase inside Case Study -->
+                        <div class="cs-dashboard-embed-grid">
+                          
+                          <!-- Sheet 1 Embed -->
+                          <div class="cs-embed-card card hover-glow">
+                            <div class="cs-embed-header">
+                              <span class="badge-dot"></span>
+                              <span class="text-mono">Sheet 1: Executive Sales & Revenue Performance</span>
+                            </div>
+                            <div class="dashboard-img-wrapper" data-lightbox="retail sales dashboard images/retail-sales-dashboard-sheet1.png" title="Click to enlarge">
+                              <img 
+                                src="retail sales dashboard images/retail-sales-dashboard-sheet1.png" 
+                                onerror="this.onerror=null; this.src='IMAGES/retail sales dashboard images/retail-sales-dashboard-sheet1.png';"
+                                alt="Power BI Dashboard Sheet 1: Sales & Orders Overview" 
+                                class="dashboard-screenshot-img"
+                                loading="lazy"
+                              />
+                              <div class="img-zoom-overlay">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                                <span>Enlarge Sheet 1</span>
+                              </div>
+                            </div>
+                            <div class="cs-embed-footer text-mono">
+                              <span>Total Sales: <strong>$2.30M</strong></span> · 
+                              <span>Orders: <strong>5,009</strong></span> · 
+                              <span>Top Region: <strong>West</strong></span>
+                            </div>
+                          </div>
+
+                          <!-- Sheet 2 Embed -->
+                          <div class="cs-embed-card card hover-glow">
+                            <div class="cs-embed-header">
+                              <span class="badge-dot" style="background-color: var(--accent-gold); box-shadow: 0 0 8px var(--accent-gold);"></span>
+                              <span class="text-mono">Sheet 2: Profitability, Discount Curves & Loss States</span>
+                            </div>
+                            <div class="dashboard-img-wrapper" data-lightbox="retail sales dashboard images/retail-sales-dashboard-sheet2.png" title="Click to enlarge">
+                              <img 
+                                src="retail sales dashboard images/retail-sales-dashboard-sheet2.png" 
+                                onerror="this.onerror=null; this.src='IMAGES/retail sales dashboard images/retail-sales-dashboard-sheet2.png';"
+                                alt="Power BI Dashboard Sheet 2: Profitability & Discount Analysis" 
+                                class="dashboard-screenshot-img"
+                                loading="lazy"
+                              />
+                              <div class="img-zoom-overlay">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                                <span>Enlarge Sheet 2</span>
+                              </div>
+                            </div>
+                            <div class="cs-embed-footer text-mono">
+                              <span>Total Profit: <strong>$286.40K</strong></span> · 
+                              <span>Loss States: <strong>10</strong></span> · 
+                              <span>Discount Threshold: <strong>> 30%</strong></span>
+                            </div>
+                          </div>
+
+                        </div>
+
+                      </div>
+                    </div>
+
+                    <!-- Step 8 -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">08</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Key Insights</h5>
+                        <p><strong>West region generated the highest sales; Technology was the strongest category by profitability.</strong> However, heavy discounting in Furniture (specifically Tables and Bookcases) generated negative cumulative margins.</p>
+                      </div>
+                    </div>
+
+                    <!-- Step 9 -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">09</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Root Cause Analysis</h5>
+                        <p>Orders discounted above ~30% were systematically associated with loss-making outcomes across multiple categories, indicating that volume increases failed to compensate for margin dilution.</p>
+                      </div>
+                    </div>
+
+                    <!-- Step 10 -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">10</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Business Recommendations</h5>
+                        <p>Move toward controlled, threshold-based discounting rather than blanket high discounts, especially outside the strongest-margin categories. Recommend capping routine promotional discounts at 20% and requiring managerial sign-off for discounts exceeding 30%.</p>
+                      </div>
+                    </div>
+
+                    <!-- Step 11 -->
+                    <div class="cs-step hover-lift">
+                      <div class="cs-step-num">11</div>
+                      <div class="cs-step-body">
+                        <h5 class="cs-step-title">Expected Business Impact</h5>
+                        <p>Tighter discount governance on high-discount orders should protect margin without materially hurting sales volume from top-performing regions/categories.</p>
+                      </div>
+                    </div>
+
+                  </div>
+
+                  <div class="case-study-footer">
+                    <button class="btn btn-outline btn-sm accordion-close-btn hover-lift" data-target="retail-case-study">Collapse Case Study ↑</button>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+          </article>
+
+        </div>
+
+
+        <!-- Secondary Projects Grid (3 Cards with Dynamic Hover) -->
+        <div class="secondary-projects-header scroll-reveal">
+          <h3 class="secondary-title">Additional Analytics Projects & Job Simulations</h3>
+          <p class="secondary-subtitle">Focused dashboards, customer segmentation models, and consulting simulations.</p>
+        </div>
+
+        <div class="secondary-grid">
+          
+          <!-- Secondary Card 1 -->
+          <div class="secondary-card card card-interactive scroll-reveal hover-lift">
+            <div class="secondary-top">
+              <span class="tool-tag text-mono hover-glow">Power BI · DAX</span>
+              <span class="secondary-type">BI Dashboard</span>
+            </div>
+            <h4 class="secondary-heading">Sales & Profit Performance Dashboard</h4>
+            <p class="secondary-desc">
+              Multi-source data ingested via Power Query with a star-schema data model. Built an interactive drill-down dashboard identifying 3 low-margin product segments and practical optimization recommendations.
+            </p>
+            <div class="secondary-tags">
+              <span class="hover-lift">Star Schema</span>
+              <span class="hover-lift">Power Query</span>
+              <span class="hover-lift">DAX Measures</span>
+            </div>
+          </div>
+
+          <!-- Secondary Card 2 -->
+          <div class="secondary-card card card-interactive scroll-reveal hover-lift">
+            <div class="secondary-top">
+              <span class="tool-tag text-mono hover-glow">Tableau · Storyboards</span>
+              <span class="secondary-type">Segmentation</span>
+            </div>
+            <h4 class="secondary-heading">Customer Segmentation & Revenue Analysis</h4>
+            <p class="secondary-desc">
+              Multi-view dashboards applying RFM-based logic for customer targeting, upselling, and retention. Packaged and presented as an executive stakeholder storyboard with actionable cohorts.
+            </p>
+            <div class="secondary-tags">
+              <span class="hover-lift">RFM Analysis</span>
+              <span class="hover-lift">Storyboarding</span>
+              <span class="hover-lift">Calculated Fields</span>
+            </div>
+          </div>
+
+          <!-- Secondary Card 3 -->
+          <div class="secondary-card card card-interactive scroll-reveal hover-lift">
+            <div class="secondary-top">
+              <span class="tool-tag text-mono hover-glow">Deloitte · Forage</span>
+              <span class="secondary-type">Simulation</span>
+            </div>
+            <h4 class="secondary-heading">Data Analytics Job Simulation</h4>
+            <p class="secondary-desc">
+              Consulting-style job simulation covering structured data classification, business problem framing, and strategic insight generation using rigorous root-cause thinking.
+            </p>
+            <div class="secondary-tags">
+              <span class="hover-lift">Problem Framing</span>
+              <span class="hover-lift">Root Cause</span>
+              <span class="hover-lift">Client Advisory</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. Experience Section (Transferable BA Narrative) -->
+    <section id="experience" class="section experience-section">
+      <div class="container">
+        
+        <div class="section-header scroll-reveal">
+          <span class="section-badge hover-lift">04. Career Journey</span>
+          <h2 class="section-title">Professional Experience</h2>
+          <p class="section-subtitle">A proven track record of stakeholder management, KPI monitoring, and commercial problem solving.</p>
+        </div>
+
+        <div class="timeline-container">
+          
+          <!-- Role 1 -->
+          <div class="timeline-item scroll-reveal">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="timeline-content card card-interactive hover-lift">
+              <div class="role-header">
+                <div>
+                  <h3 class="role-title">Client Relationship Manager</h3>
+                  <div class="role-company">ITT – India's Talent Talks</div>
+                </div>
+                <span class="role-date text-mono hover-glow">Jun 2025 – Present</span>
+              </div>
+
+              <ul class="role-bullets">
+                <li class="hover-lift">Manage high-value client portfolios; analyse engagement and retention data using Excel dashboards to identify churn risks and improvement opportunities.</li>
+                <li class="hover-lift">Translate complex business requirements into structured action plans aligned with revenue and growth objectives — core BRD/FRD practice.</li>
+                <li class="hover-lift">Design and maintain KPI scorecards to track team and account performance, enabling data-driven course corrections.</li>
+                <li class="hover-lift">Collaborate with cross-functional teams (sales, ops, delivery) to streamline service delivery workflows, reducing resolution TAT by ~20%.</li>
+                <li class="hover-lift">Generate periodic performance reports and executive-level summaries to support leadership decision-making.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Role 2 -->
+          <div class="timeline-item scroll-reveal">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="timeline-content card card-interactive hover-lift">
+              <div class="role-header">
+                <div>
+                  <h3 class="role-title">Trainer / Educator</h3>
+                  <div class="role-company">PlanetSpark</div>
+                </div>
+                <span class="role-date text-mono hover-glow">Jan 2024 – Jun 2025</span>
+              </div>
+
+              <ul class="role-bullets">
+                <li class="hover-lift">Designed structured, data-backed performance evaluation frameworks to track and improve student outcomes.</li>
+                <li class="hover-lift">Leveraged AI and reporting tools to automate feedback tracking, reducing manual effort and increasing reporting accuracy.</li>
+                <li class="hover-lift">Identified learning gap patterns through data analysis and implemented targeted improvement strategies.</li>
+                <li class="hover-lift">Communicated complex performance insights to stakeholders (parents, management) in clear, non-technical language.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Role 3 -->
+          <div class="timeline-item scroll-reveal">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="timeline-content card card-interactive hover-lift">
+              <div class="role-header">
+                <div>
+                  <h3 class="role-title">Business Development Manager</h3>
+                  <div class="role-company">DYD Industrial Solutions</div>
+                </div>
+                <span class="role-date text-mono hover-glow">Sep 2023 – Dec 2023</span>
+              </div>
+
+              <ul class="role-bullets">
+                <li class="hover-lift">Directed a team of 25 sales and service engineers; exceeded quarterly revenue targets by 15% through data-driven pipeline management.</li>
+                <li class="hover-lift">Increased qualified lead volume by 30% by deploying data-driven prospecting strategies and CRM-based segmentation.</li>
+                <li class="hover-lift">Conducted in-depth market research and competitor benchmarking to refine pricing strategy and improve win rates.</li>
+                <li class="hover-lift">Built long-term client relationships using structured engagement planning and needs-based analysis.</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. Education & Certifications Section -->
+    <section id="education" class="section education-section">
+      <div class="container">
+        
+        <div class="section-header scroll-reveal">
+          <span class="section-badge hover-lift">05. Credentials</span>
+          <h2 class="section-title">Education & Certifications</h2>
+          <p class="section-subtitle">Academic foundations paired with industry analytics certifications.</p>
+        </div>
+
+        <div class="edu-cert-grid">
+          
+          <!-- Education Column -->
+          <div class="edu-column scroll-reveal">
+            <h3 class="column-heading">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+              Academic Background
+            </h3>
+
+            <div class="edu-list">
+              <div class="edu-card card card-interactive hover-lift">
+                <div class="edu-degree">B.Tech, Mechanical Engineering</div>
+                <div class="edu-school">GLA University</div>
+                <p class="edu-detail">Rigorous mathematical foundations, quantitative modeling, systems analysis, and structured problem decomposition.</p>
+              </div>
+
+              <div class="edu-card card card-interactive hover-lift">
+                <div class="edu-degree">Bachelor of Education (B.Ed.)</div>
+                <div class="edu-school">RMPS University</div>
+                <p class="edu-detail">Stakeholder communication, pedagogical delivery, curriculum structure, and performance evaluation frameworks.</p>
+              </div>
+
+              <div class="edu-card card card-interactive hover-lift">
+                <div class="edu-degree">PG Diploma in Business Analytics <span class="badge-pill">Ongoing</span></div>
+                <div class="edu-school">Career Switch Institute | DCAA</div>
+                <p class="edu-detail">Comprehensive program in Business Intelligence, Advanced SQL, Data Warehousing, Power BI, EDA, and business reporting.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications Column -->
+          <div class="cert-column scroll-reveal">
+            <h3 class="column-heading">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+              Verified Certifications
+            </h3>
+
+            <div class="cert-list">
+              
+              <!-- Microsoft Power BI Certs -->
+              <div class="cert-card card card-interactive hover-lift">
+                <div class="cert-org">Microsoft</div>
+                <div class="cert-name">Clean, Transform & Load Data in Power BI</div>
+                <div class="cert-meta text-mono">Power Query · ETL Processes · Data Ingestion</div>
+              </div>
+
+              <div class="cert-card card card-interactive hover-lift">
+                <div class="cert-org">Microsoft</div>
+                <div class="cert-name">Scope & Report Design Requirements in Power BI</div>
+                <div class="cert-meta text-mono">Requirement Gathering · Wireframing · KPI Mapping</div>
+              </div>
+
+              <div class="cert-card card card-interactive hover-lift">
+                <div class="cert-org">Microsoft</div>
+                <div class="cert-name">Design Power BI Reports</div>
+                <div class="cert-meta text-mono">DAX Modeling · Interactive Visuals · Dashboard UX</div>
+              </div>
+
+              <!-- Deloitte Job Simulations -->
+              <div class="cert-card card card-interactive hover-lift">
+                <div class="cert-org">Deloitte Australia (Forage)</div>
+                <div class="cert-name">Data Analytics Job Simulation</div>
+                <div class="cert-meta text-mono">Problem Framing · Statistical Analysis · Client Delivery</div>
+              </div>
+
+              <div class="cert-card card card-interactive hover-lift">
+                <div class="cert-org">Deloitte (Forage)</div>
+                <div class="cert-name">Data Labelling Job Simulation</div>
+                <div class="cert-meta text-mono">Data Categorization · Data Quality · Cleansing</div>
+              </div>
+
+              <!-- Additional Analytics -->
+              <div class="cert-card card card-interactive hover-lift">
+                <div class="cert-org">Industry Credentials</div>
+                <div class="cert-name">DCAA & CCC (Course on Computer Concepts)</div>
+                <div class="cert-meta text-mono">Advanced Computing · Database Foundations</div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 7. Resume Section -->
+    <section id="resume" class="section resume-section">
+      <div class="container">
+        
+        <div class="resume-card card card-interactive scroll-reveal">
+          <div class="resume-content-layout">
+            
+            <div class="resume-text-side">
+              <span class="section-badge hover-lift">06. Verification</span>
+              <h2 class="resume-heading">Same story, one PDF.</h2>
+              <p class="resume-subtext">
+                Everything on this page — projects, experience, competencies, and figures — matches the resume exactly.
+              </p>
+
+              <div class="resume-highlights">
+                <div class="r-item hover-lift">
+                  <span class="r-check">✓</span>
+                  <span><strong>Customer Churn Analysis:</strong> 7,043 records · SQL + Power BI</span>
+                </div>
+                <div class="r-item hover-lift">
+                  <span class="r-check">✓</span>
+                  <span><strong>Retail Sales Analysis:</strong> 10,000 records · Discount governance</span>
+                </div>
+                <div class="r-item hover-lift">
+                  <span class="r-check">✓</span>
+                  <span><strong>3+ Years Experience:</strong> Client management & revenue strategy</span>
+                </div>
+              </div>
+
+              <div class="resume-actions">
+                <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary hover-glow" id="view-resume-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                  <span>View Resume</span>
+                </a>
+                <a href="resume.pdf" download="Kaushlendra_Saxena_Resume.pdf" class="btn btn-outline hover-glow" id="download-resume-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                  <span>Download Resume</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Visual Resume Snapshot Card with Interactive Tilt -->
+            <div class="resume-preview-box">
+              <div class="resume-sheet hover-tilt">
+                <div class="sheet-header">
+                  <div class="sheet-name">KAUSHLENDRA SAXENA</div>
+                  <div class="sheet-title text-mono">Business Analyst | SQL · Power BI · Excel · Tableau</div>
+                </div>
+                <div class="sheet-body-lines">
+                  <div class="sheet-section-title">FLAGSHIP PROJECTS</div>
+                  <div class="sheet-bullet">▪ Customer Churn & Retention Analysis (Excel, SQL, Power BI) — 71.8% Churn Risk Persona</div>
+                  <div class="sheet-bullet">▪ Retail Sales & Profitability Analysis (Superstore) — 10k Orders & Discount Governance</div>
+                  <div class="sheet-section-title">PROFESSIONAL EXPERIENCE</div>
+                  <div class="sheet-bullet">▪ Client Relationship Manager | ITT – India's Talent Talks</div>
+                  <div class="sheet-bullet">▪ Trainer / Educator | PlanetSpark</div>
+                  <div class="sheet-bullet">▪ Business Development Manager | DYD Industrial Solutions</div>
+                  <div class="sheet-section-title">EDUCATION & CERTIFICATIONS</div>
+                  <div class="sheet-bullet">▪ B.Tech Mechanical (GLA Univ) · PG Diploma Business Analytics (Ongoing)</div>
+                  <div class="sheet-bullet">▪ Microsoft Certified Power BI Specialist (3x Modules) · Deloitte Forage</div>
+                </div>
+                <div class="sheet-watermark">RESUME.PDF</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 8. Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        
+        <div class="section-header scroll-reveal">
+          <span class="section-badge hover-lift">07. Get In Touch</span>
+          <h2 class="section-title">Let's connect.</h2>
+          <p class="section-subtitle">Interested in discussing analytics, business problems, or opportunities? I'd be happy to connect.</p>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- LinkedIn Card -->
+          <a href="https://linkedin.com/in/kaushlendra-saxena-b74536112" target="_blank" rel="noopener noreferrer" class="contact-card card card-interactive hover-lift scroll-reveal">
+            <div class="contact-card-icon hover-spin">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.25a1.59 1.59 0 0 0-1.6 1.6 1.6 1.6 0 0 0 1.6 1.6 1.6 1.6 0 0 0 1.6-1.6 1.59 1.59 0 0 0-1.6-1.6z"></path></svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-type text-mono">LinkedIn Profile</span>
+              <span class="contact-value">linkedin.com/in/kaushlendra-saxena-b74536112</span>
+            </div>
+            <span class="contact-arrow">→</span>
+          </a>
+
+          <!-- Email Card -->
+          <a href="mailto:saxenakaushlendra91@gmail.com" class="contact-card card card-interactive hover-lift scroll-reveal">
+            <div class="contact-card-icon hover-spin">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-type text-mono">Direct Email</span>
+              <span class="contact-value">saxenakaushlendra91@gmail.com</span>
+            </div>
+            <span class="contact-arrow">→</span>
+          </a>
+
+          <!-- Phone Card -->
+          <a href="tel:+919125080676" class="contact-card card card-interactive hover-lift scroll-reveal">
+            <div class="contact-card-icon hover-spin">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-type text-mono">Mobile / WhatsApp</span>
+              <span class="contact-value">+91-9125080676</span>
+            </div>
+            <span class="contact-arrow">→</span>
+          </a>
+
+          <!-- GitHub Card -->
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-card card card-interactive hover-lift scroll-reveal">
+            <div class="contact-card-icon hover-spin">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path></svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-type text-mono">Code & Query Repository</span>
+              <span class="contact-value">GitHub / Analytics Projects</span>
+            </div>
+            <span class="contact-arrow">→</span>
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-left">
+        <span class="footer-brand">Kaushlendra Saxena</span>
+        <p class="footer-copy">© 2026 · Business Analyst · Designed with precision</p>
+      </div>
+      
+      <div class="footer-nav">
+        <a href="#home" class="hover-lift">Home</a>
+        <a href="#about" class="hover-lift">About</a>
+        <a href="#skills" class="hover-lift">Skills</a>
+        <a href="#projects" class="hover-lift">Projects</a>
+        <a href="#experience" class="hover-lift">Experience</a>
+        <a href="#resume" class="hover-lift">Resume</a>
+      </div>
+
+      <div class="footer-right">
+        <a href="#home" class="back-to-top-btn hover-lift" aria-label="Back to top">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M14.707 12.707a1 1 0 01-1.414 0L10 9.414l-3.293 3.293a1 1 0 01-1.414-1.414l4-4a1 1 0 011.414 0l4 4a1 1 0 010 1.414z" clip-rule="evenodd"></path></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Vanilla JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
